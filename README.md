@@ -1,2 +1,4 @@
 # FrizikLauncher-Update
-FrizikLauncher where will be updates
+Version 2.5.0
+Minecraft Launcher
+Updates on
